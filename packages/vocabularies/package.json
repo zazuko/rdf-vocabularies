@@ -111,6 +111,7 @@
     "@vocabulary/sf": "^1.0.6",
     "@vocabulary/sh": "^2.1.0",
     "@vocabulary/shsh": "^2.0.0",
+    "@vocabulary/sstim": "^0.0.0",
     "@vocabulary/shex": "^1.1.0",
     "@vocabulary/sioc": "^1.0.6",
     "@vocabulary/skos": "^1.0.6",

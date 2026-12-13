@@ -1,0 +1,7 @@
+<https://prefix.zazuko.com/sstim:> <http://dbpedia.org/ontology/filename> "@vocabulary/sstim/sstim.nq" .
+<https://prefix.zazuko.com/sstim:> <http://purl.org/dc/terms/description> "An OWL 2 ontology for describing parameter-specified delivery of structured sensory input, including techniques, protocols, implementations, exposure conditions, observations, safety metadata, and evidence-qualified claims." .
+<https://prefix.zazuko.com/sstim:> <http://purl.org/dc/terms/title> "Sensory Stimulation Ontology (SSTIM)" .
+<https://prefix.zazuko.com/sstim:> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdfa#PrefixMapping> .
+<https://prefix.zazuko.com/sstim:> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/sstim> .
+<https://prefix.zazuko.com/sstim:> <http://www.w3.org/ns/rdfa#prefix> "sstim" .
+<https://prefix.zazuko.com/sstim:> <http://www.w3.org/ns/rdfa#uri> <https://w3id.org/sstim#> .
