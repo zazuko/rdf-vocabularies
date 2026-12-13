@@ -98,6 +98,7 @@ const packagedPrefixes = {
   'sosa': 'http://www.w3.org/ns/sosa/',
   'sou': 'http://qudt.org/vocab/sou/',
   'ssn': 'http://www.w3.org/ns/ssn/',
+  'sstim': 'https://w3id.org/sstim#',
   'stat': 'http://www.w3.org/ns/posix/stat#',
   'string': 'http://www.w3.org/2000/10/swap/string#',
   'test': 'http://www.w3.org/2006/03/test-description#',
