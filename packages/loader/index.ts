@@ -35,7 +35,7 @@ export function create<P extends Record<string, string>>(prefixMap: P): Loader<P
 
     if (!!only && Array.isArray(only)) {
       only.forEach((prefix: keyof P) => {
-        if (prefix in prefixMap) {
+        if (Object.hasOwn(prefixMap, prefix)) {
           selectedPrefixes.push(prefix)
         } else {
           console.warn(`unknown prefix '${String(prefix)}'`)

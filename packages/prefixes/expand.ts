@@ -6,7 +6,7 @@ export function getParts(prefixed: string): { term: string; baseIRI: string; pre
     return null
   }
 
-  const baseIRI = prefixes[prefix]
+  const baseIRI = Object.hasOwn(prefixes, prefix) ? prefixes[prefix] : undefined
   if (!baseIRI) {
     throw new Error(`Unavailable prefix '${prefix}:'`)
   }

@@ -69,6 +69,12 @@ describe('expand', () => {
     expect(() => expand('foo:Class')).to.throw()
   })
 
+  it('throws for Object.prototype property names as prefixes', () => {
+    expect(() => expand('toString:Class')).to.throw()
+    expect(() => expand('constructor:Class')).to.throw()
+    expect(() => expand('__proto__:Class')).to.throw()
+  })
+
   it('expands only if exists with a given type', async () => {
     const Class = expand('rdfs:Class')
     const Property = expand('rdf:Property')
