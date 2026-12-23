@@ -6,7 +6,7 @@ import { vocabularies } from './vocabularies.js'
 
 // memoizing the prefixes already used in 'expand'
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-export const loadedPrefixes: Datasets<any> = {}
+export const loadedPrefixes: Datasets<any> = Object.create(null)
 
 type Types = (string | NamedNode)[]
 
@@ -18,7 +18,7 @@ export async function expandWithCheck(prefixed: string, types: Types): Promise<s
 
   const { prefix, term, baseIRI } = parts
 
-  if (!(prefix in loadedPrefixes)) {
+  if (!Object.hasOwn(loadedPrefixes, prefix)) {
     // if not previously loaded, load and memoize for later use
     const datasets = await vocabularies({ only: [prefix], factory: rdf })
     loadedPrefixes[prefix] = datasets[prefix]
