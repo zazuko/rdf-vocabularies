@@ -13,8 +13,8 @@ export function shrink(iri: string, extraPrefixes: Record<string, string> = {}) 
   const candidates = Array.from(Object.entries(prefixes)).filter(([, baseIRI]) => iri.startsWith(baseIRI))
   if (candidates.length) {
     candidates.sort(([, iri1], [, iri2]) => iri2.length - iri1.length)
-    const found = candidates[0]
-    return iri.replace(new RegExp(`^${found[1]}`), `${found[0]}:`)
+    const [prefix, baseIRI] = candidates[0]
+    return `${prefix}:${iri.slice(baseIRI.length)}`
   }
   return ''
 }

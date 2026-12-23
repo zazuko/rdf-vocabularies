@@ -152,6 +152,16 @@ describe('shrink', () => {
     expect(shrink('http://example.com/foo2/test')).to.eq('foo2:test')
     expect(shrink('http://example.com/foo2/bar/test')).to.eq('bar2:test')
   })
+
+  it('handles regex metacharacters in custom prefixes without regex injection', () => {
+    const customPrefixes = {
+      ex: 'http://example.com/a+b(c)[d]?*',
+      'ex$1': 'http://example.com/dollar/',
+    }
+
+    expect(shrink('http://example.com/a+b(c)[d]?*term', customPrefixes)).to.eq('ex:term')
+    expect(shrink('http://example.com/dollar/term', customPrefixes)).to.eq('ex$1:term')
+  })
 })
 
 describe('user-defined prefixes', () => {
